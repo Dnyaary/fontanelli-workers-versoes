@@ -1,9 +1,9 @@
 {
-  "version": "12.0.32",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.32/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.32/FontanelliWorkers-Setup.exe",
-  "sha256": "0eabd336acea97149e03d7ba501f3c7c9ef610ec09bda9c394a2b96176ccedf0",
-  "size": 11879936,
-  "setup_size": 5744439,
-  "notes": "## Correção\n- **Forçar A4** agora usa sempre o **A4 P&B** (R$ 1,50), mesmo quando a prancha tem cor."
+  "version": "12.0.33",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.33/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.33/FontanelliWorkers-Setup.exe",
+  "sha256": "41741c68d4c5dddba000faa120016af9e66db6c607e912c0ffab3f6b1135b6a0",
+  "size": 11865088,
+  "setup_size": 5744539,
+  "notes": "## Correção no orçamento\n- Campos de quantidade, valor e desconto: ao clicar, o valor fica todo selecionado e o que for digitado substitui (antes podia virar \"0,000,50\" e o preço ficava zero).\n- Valor que não dá para ler fica com borda vermelha; ao sair do campo, o valor aparece formatado (0,5 → 0,50)."
 }
