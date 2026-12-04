@@ -1,9 +1,9 @@
 {
-  "version": "12.0.31",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.31/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.31/FontanelliWorkers-Setup.exe",
-  "sha256": "db40a7cce3a3410aadbd91b0da3809bced10b7f4467635c6593cbac59a0af922",
-  "size": 11877888,
-  "setup_size": 5743913,
-  "notes": "## Novidades na lista de pranchas\n- **Formato: todos** — filtra a lista pelos formatos marcados (A0–A4, Metro, Personalizado), com quantas pranchas tem cada um.\n- **Forçar A4** — as pranchas selecionadas (ou, sem seleção, todas as que aparecem na lista) viram A4 210 × 297 mm com o preço do A4 (P&B ou Txt Color, pela cor). Para voltar: Ajuste manual → Restaurar automático."
+  "version": "12.0.32",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.32/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.32/FontanelliWorkers-Setup.exe",
+  "sha256": "0eabd336acea97149e03d7ba501f3c7c9ef610ec09bda9c394a2b96176ccedf0",
+  "size": 11879936,
+  "setup_size": 5744439,
+  "notes": "## Correção\n- **Forçar A4** agora usa sempre o **A4 P&B** (R$ 1,50), mesmo quando a prancha tem cor."
 }
