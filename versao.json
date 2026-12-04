@@ -1,9 +1,9 @@
 {
-  "version": "12.0.30",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.30/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.30/FontanelliWorkers-Setup.exe",
-  "sha256": "d687bfa0917b397747b583bcca340d58542c84b37c10ba025af9e3b45037c08b",
-  "size": 11825664,
-  "setup_size": 5736426,
-  "notes": "## Correções\n- **Ajuste manual:** ao mudar largura/altura, o formato e o preço acompanham a medida nova (ex.: 297 × 420 mm passa para A3 e cobra A3). Vale também no ajuste em lote.\n- **Vencimento:** orçamento novo sempre começa com a data de hoje e à vista — não herda mais data/vencimento do rascunho anterior (vencimento \"preso\" num dia antigo).\n- Programa aberto de um dia para o outro: o vencimento mostrado é recalculado."
+  "version": "12.0.31",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.31/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.31/FontanelliWorkers-Setup.exe",
+  "sha256": "db40a7cce3a3410aadbd91b0da3809bced10b7f4467635c6593cbac59a0af922",
+  "size": 11877888,
+  "setup_size": 5743913,
+  "notes": "## Novidades na lista de pranchas\n- **Formato: todos** — filtra a lista pelos formatos marcados (A0–A4, Metro, Personalizado), com quantas pranchas tem cada um.\n- **Forçar A4** — as pranchas selecionadas (ou, sem seleção, todas as que aparecem na lista) viram A4 210 × 297 mm com o preço do A4 (P&B ou Txt Color, pela cor). Para voltar: Ajuste manual → Restaurar automático."
 }
