@@ -1,9 +1,9 @@
 {
-  "version": "12.0.36",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.36/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.36/FontanelliWorkers-Setup.exe",
-  "sha256": "803ca6753ed0fe91d3a70d80c8d5853acf874b31e85829ef520839f2d33cd358",
-  "size": 12015104,
-  "setup_size": 5788709,
-  "notes": "## Sugestões dos operadores\n- **A4 automático:** prancha menor que A4 (ex.: 19 × 27 cm) passa a ser classificada e cobrada como A4.\n- **Abrir .zip:** em Adicionar PDFs, arrastar e soltar, \"Abrir com\" e Pasta de entrada — os PDFs de dentro (com subpastas) entram na lista.\n- **Refazer orçamento:** Ver vendas → Ações → \"Refazer (reabrir pranchas)\" abre as pranchas do orçamento numa guia nova, com o mesmo cliente e itens, para fazer outro orçamento (ex.: à vista → a prazo). Vai como orçamento novo; o antigo continua no Conta Azul."
+  "version": "12.0.37",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.37/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.37/FontanelliWorkers-Setup.exe",
+  "sha256": "18207a161ba913a3b13616208e9d821a65fc4dd981ce7236978b66e7de26b881",
+  "size": 12032512,
+  "setup_size": 5787909,
+  "notes": "## Correção\n- PDFs extraídos de .zip não são mais apagados pela limpeza de 30 dias enquanto algum orçamento salvo usar eles — o **Refazer** continua abrindo as pranchas."
 }
