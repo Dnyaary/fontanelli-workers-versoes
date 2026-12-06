@@ -1,9 +1,9 @@
 {
-  "version": "12.0.33",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.33/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.33/FontanelliWorkers-Setup.exe",
-  "sha256": "41741c68d4c5dddba000faa120016af9e66db6c607e912c0ffab3f6b1135b6a0",
-  "size": 11865088,
-  "setup_size": 5744539,
-  "notes": "## Correção no orçamento\n- Campos de quantidade, valor e desconto: ao clicar, o valor fica todo selecionado e o que for digitado substitui (antes podia virar \"0,000,50\" e o preço ficava zero).\n- Valor que não dá para ler fica com borda vermelha; ao sair do campo, o valor aparece formatado (0,5 → 0,50)."
+  "version": "12.0.36",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.36/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.36/FontanelliWorkers-Setup.exe",
+  "sha256": "803ca6753ed0fe91d3a70d80c8d5853acf874b31e85829ef520839f2d33cd358",
+  "size": 12015104,
+  "setup_size": 5788709,
+  "notes": "## Sugestões dos operadores\n- **A4 automático:** prancha menor que A4 (ex.: 19 × 27 cm) passa a ser classificada e cobrada como A4.\n- **Abrir .zip:** em Adicionar PDFs, arrastar e soltar, \"Abrir com\" e Pasta de entrada — os PDFs de dentro (com subpastas) entram na lista.\n- **Refazer orçamento:** Ver vendas → Ações → \"Refazer (reabrir pranchas)\" abre as pranchas do orçamento numa guia nova, com o mesmo cliente e itens, para fazer outro orçamento (ex.: à vista → a prazo). Vai como orçamento novo; o antigo continua no Conta Azul."
 }
