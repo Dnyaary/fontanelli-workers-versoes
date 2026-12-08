@@ -1,9 +1,9 @@
 {
-  "version": "12.0.38",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.38/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.38/FontanelliWorkers-Setup.exe",
-  "sha256": "0fca5b0fbc5f82195e9ada8f1a3e540dbe60822af3754203e7482a155ee96346",
-  "size": 12035072,
-  "setup_size": 5788217,
-  "notes": "## Documentos: Ofício, A5 e A6\n- No **Ajuste manual** (e no ajuste em lote), o Formato ganhou **Ofício (216 × 330 mm)**, **A5** e **A6**. Ao escolher, a prancha perde o preço da tabela e o operador digita o preço em \"Preço manual\".\n- No orçamento e no Conta Azul, vão como **Serviço Gráfico Personalizado**, com o formato no detalhe. Sem preço, o orçamento não é enviado.\n- O botão **Forçar A4** agora se chama **Transformar em documento** (mesmo comportamento)."
+  "version": "12.0.39",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.39/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.39/FontanelliWorkers-Setup.exe",
+  "sha256": "fe147207a1e1c94375da2f807a4257312489675a440efcd316e9aa30514a4325",
+  "size": 12067328,
+  "setup_size": 5797717,
+  "notes": "## Documentos: total digitado\n- Em linha de documento (Ofício, A5, A6), o **Total** do orçamento fica editável: digite o valor do trabalho todo (ex.: 30 cartões = R$ 200,00) e o unitário é calculado sozinho.\n- Documentos do mesmo formato ficam numa linha só."
 }
