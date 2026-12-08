@@ -1,9 +1,9 @@
 {
-  "version": "12.0.39",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.39/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.39/FontanelliWorkers-Setup.exe",
-  "sha256": "fe147207a1e1c94375da2f807a4257312489675a440efcd316e9aa30514a4325",
-  "size": 12067328,
-  "setup_size": 5797717,
-  "notes": "## Documentos: total digitado\n- Em linha de documento (Ofício, A5, A6), o **Total** do orçamento fica editável: digite o valor do trabalho todo (ex.: 30 cartões = R$ 200,00) e o unitário é calculado sozinho.\n- Documentos do mesmo formato ficam numa linha só."
+  "version": "12.0.40",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.40/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.40/FontanelliWorkers-Setup.exe",
+  "sha256": "1bed51aafe94c46fc3d559958d32a8e54f8faccd02524c295526e02bd57b74a6",
+  "size": 12071424,
+  "setup_size": 5798342,
+  "notes": "## Correção\n- Documento (Ofício, A5, A6) no orçamento: **Valor unitário e Total** agora aceitam digitação. Digitar um calcula o outro."
 }
