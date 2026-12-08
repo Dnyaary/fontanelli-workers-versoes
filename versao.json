@@ -1,9 +1,9 @@
 {
-  "version": "12.0.37",
-  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.37/FontanelliWorkers.exe",
-  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.37/FontanelliWorkers-Setup.exe",
-  "sha256": "18207a161ba913a3b13616208e9d821a65fc4dd981ce7236978b66e7de26b881",
-  "size": 12032512,
-  "setup_size": 5787909,
-  "notes": "## Correção\n- PDFs extraídos de .zip não são mais apagados pela limpeza de 30 dias enquanto algum orçamento salvo usar eles — o **Refazer** continua abrindo as pranchas."
+  "version": "12.0.38",
+  "url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.38/FontanelliWorkers.exe",
+  "setup_url": "https://github.com/Dnyaary/fontanelli-workers-versoes/releases/download/v12.0.38/FontanelliWorkers-Setup.exe",
+  "sha256": "0fca5b0fbc5f82195e9ada8f1a3e540dbe60822af3754203e7482a155ee96346",
+  "size": 12035072,
+  "setup_size": 5788217,
+  "notes": "## Documentos: Ofício, A5 e A6\n- No **Ajuste manual** (e no ajuste em lote), o Formato ganhou **Ofício (216 × 330 mm)**, **A5** e **A6**. Ao escolher, a prancha perde o preço da tabela e o operador digita o preço em \"Preço manual\".\n- No orçamento e no Conta Azul, vão como **Serviço Gráfico Personalizado**, com o formato no detalhe. Sem preço, o orçamento não é enviado.\n- O botão **Forçar A4** agora se chama **Transformar em documento** (mesmo comportamento)."
 }
